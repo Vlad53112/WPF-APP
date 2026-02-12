@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Professional\\Desktop\\Colegiu\\WPF\\ProectGeneral\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CFB3E9-CBD8-426D-8DC2-C0A28556BAD3}|ProectGeneral\\ProectGeneral.csproj|c:\\users\\professional\\desktop\\colegiu\\wpf\\proectgeneral\\proectgeneral\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A8CFB3E9-CBD8-426D-8DC2-C0A28556BAD3}|ProectGeneral\\ProectGeneral.csproj|solutionrelative:proectgeneral\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CFB3E9-CBD8-426D-8DC2-C0A28556BAD3}|ProectGeneral\\ProectGeneral.csproj|c:\\users\\professional\\desktop\\colegiu\\wpf\\proectgeneral\\proectgeneral\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8CFB3E9-CBD8-426D-8DC2-C0A28556BAD3}|ProectGeneral\\ProectGeneral.csproj|solutionrelative:proectgeneral\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CFB3E9-CBD8-426D-8DC2-C0A28556BAD3}|ProectGeneral\\ProectGeneral.csproj|c:\\users\\professional\\desktop\\colegiu\\wpf\\proectgeneral\\proectgeneral\\tiket.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8CFB3E9-CBD8-426D-8DC2-C0A28556BAD3}|ProectGeneral\\ProectGeneral.csproj|solutionrelative:proectgeneral\\tiket.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CFB3E9-CBD8-426D-8DC2-C0A28556BAD3}|ProectGeneral\\ProectGeneral.csproj|c:\\users\\professional\\desktop\\colegiu\\wpf\\proectgeneral\\proectgeneral\\filiale.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8CFB3E9-CBD8-426D-8DC2-C0A28556BAD3}|ProectGeneral\\ProectGeneral.csproj|solutionrelative:proectgeneral\\filiale.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CFB3E9-CBD8-426D-8DC2-C0A28556BAD3}|ProectGeneral\\ProectGeneral.csproj|c:\\users\\professional\\desktop\\colegiu\\wpf\\proectgeneral\\proectgeneral\\inseraretiket.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8CFB3E9-CBD8-426D-8DC2-C0A28556BAD3}|ProectGeneral\\ProectGeneral.csproj|solutionrelative:proectgeneral\\inseraretiket.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Professional\\Desktop\\Colegiu\\WPF\\ProectGeneral\\ProectGeneral\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "ProectGeneral\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Professional\\Desktop\\Colegiu\\WPF\\ProectGeneral\\ProectGeneral\\MainWindow.xaml",
+              "RelativeToolTip": "ProectGeneral\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-12T20:44:28.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Filiale.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Professional\\Desktop\\Colegiu\\WPF\\ProectGeneral\\ProectGeneral\\Filiale.xaml.cs",
+              "RelativeDocumentMoniker": "ProectGeneral\\Filiale.xaml.cs",
+              "ToolTip": "C:\\Users\\Professional\\Desktop\\Colegiu\\WPF\\ProectGeneral\\ProectGeneral\\Filiale.xaml.cs",
+              "RelativeToolTip": "ProectGeneral\\Filiale.xaml.cs",
+              "ViewState": "AQIAACMAAAAAAAAAAAAwwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T21:37:25.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Inseraretiket.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Professional\\Desktop\\Colegiu\\WPF\\ProectGeneral\\ProectGeneral\\Inseraretiket.xaml.cs",
+              "RelativeDocumentMoniker": "ProectGeneral\\Inseraretiket.xaml.cs",
+              "ToolTip": "C:\\Users\\Professional\\Desktop\\Colegiu\\WPF\\ProectGeneral\\ProectGeneral\\Inseraretiket.xaml.cs",
+              "RelativeToolTip": "ProectGeneral\\Inseraretiket.xaml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T21:37:24.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Professional\\Desktop\\Colegiu\\WPF\\ProectGeneral\\ProectGeneral\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ProectGeneral\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Professional\\Desktop\\Colegiu\\WPF\\ProectGeneral\\ProectGeneral\\MainWindow.xaml.cs",
+              "RelativeToolTip": "ProectGeneral\\MainWindow.xaml.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAAgwDkAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T21:37:22.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Tiket.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Professional\\Desktop\\Colegiu\\WPF\\ProectGeneral\\ProectGeneral\\Tiket.xaml.cs",
+              "RelativeDocumentMoniker": "ProectGeneral\\Tiket.xaml.cs",
+              "ToolTip": "C:\\Users\\Professional\\Desktop\\Colegiu\\WPF\\ProectGeneral\\ProectGeneral\\Tiket.xaml.cs",
+              "RelativeToolTip": "ProectGeneral\\Tiket.xaml.cs",
+              "ViewState": "AQIAAFAAAAAAAAAAAAAuwAsAAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T21:37:12.36Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

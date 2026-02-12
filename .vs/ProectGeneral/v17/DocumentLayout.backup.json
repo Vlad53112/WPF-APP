@@ -1,0 +1,120 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Student\\Downloads\\ProectGeneral\\ProectGeneral\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CFB3E9-CBD8-426D-8DC2-C0A28556BAD3}|ProectGeneral\\ProectGeneral.csproj|c:\\users\\student\\downloads\\proectgeneral\\proectgeneral\\proectgeneral\\bazadate\\filiala.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8CFB3E9-CBD8-426D-8DC2-C0A28556BAD3}|ProectGeneral\\ProectGeneral.csproj|solutionrelative:proectgeneral\\bazadate\\filiala.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CFB3E9-CBD8-426D-8DC2-C0A28556BAD3}|ProectGeneral\\ProectGeneral.csproj|c:\\users\\student\\downloads\\proectgeneral\\proectgeneral\\proectgeneral\\bazadate\\adresa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8CFB3E9-CBD8-426D-8DC2-C0A28556BAD3}|ProectGeneral\\ProectGeneral.csproj|solutionrelative:proectgeneral\\bazadate\\adresa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CFB3E9-CBD8-426D-8DC2-C0A28556BAD3}|ProectGeneral\\ProectGeneral.csproj|c:\\users\\student\\downloads\\proectgeneral\\proectgeneral\\proectgeneral\\filiale.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A8CFB3E9-CBD8-426D-8DC2-C0A28556BAD3}|ProectGeneral\\ProectGeneral.csproj|solutionrelative:proectgeneral\\filiale.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CFB3E9-CBD8-426D-8DC2-C0A28556BAD3}|ProectGeneral\\ProectGeneral.csproj|c:\\users\\student\\downloads\\proectgeneral\\proectgeneral\\proectgeneral\\filiale.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8CFB3E9-CBD8-426D-8DC2-C0A28556BAD3}|ProectGeneral\\ProectGeneral.csproj|solutionrelative:proectgeneral\\filiale.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CFB3E9-CBD8-426D-8DC2-C0A28556BAD3}|ProectGeneral\\ProectGeneral.csproj|c:\\users\\student\\downloads\\proectgeneral\\proectgeneral\\proectgeneral\\tiket.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8CFB3E9-CBD8-426D-8DC2-C0A28556BAD3}|ProectGeneral\\ProectGeneral.csproj|solutionrelative:proectgeneral\\tiket.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CFB3E9-CBD8-426D-8DC2-C0A28556BAD3}|ProectGeneral\\ProectGeneral.csproj|c:\\users\\student\\downloads\\proectgeneral\\proectgeneral\\proectgeneral\\tiket.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A8CFB3E9-CBD8-426D-8DC2-C0A28556BAD3}|ProectGeneral\\ProectGeneral.csproj|solutionrelative:proectgeneral\\tiket.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Adresa.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\Downloads\\ProectGeneral\\ProectGeneral\\ProectGeneral\\BazaDate\\Adresa.cs",
+              "RelativeDocumentMoniker": "ProectGeneral\\BazaDate\\Adresa.cs",
+              "ToolTip": "C:\\Users\\Student\\Downloads\\ProectGeneral\\ProectGeneral\\ProectGeneral\\BazaDate\\Adresa.cs",
+              "RelativeToolTip": "ProectGeneral\\BazaDate\\Adresa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T10:03:52.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Filiala.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\Downloads\\ProectGeneral\\ProectGeneral\\ProectGeneral\\BazaDate\\Filiala.cs",
+              "RelativeDocumentMoniker": "ProectGeneral\\BazaDate\\Filiala.cs",
+              "ToolTip": "C:\\Users\\Student\\Downloads\\ProectGeneral\\ProectGeneral\\ProectGeneral\\BazaDate\\Filiala.cs",
+              "RelativeToolTip": "ProectGeneral\\BazaDate\\Filiala.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T10:03:28.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Filiale.xaml",
+              "DocumentMoniker": "C:\\Users\\Student\\Downloads\\ProectGeneral\\ProectGeneral\\ProectGeneral\\Filiale.xaml",
+              "RelativeDocumentMoniker": "ProectGeneral\\Filiale.xaml",
+              "ToolTip": "C:\\Users\\Student\\Downloads\\ProectGeneral\\ProectGeneral\\ProectGeneral\\Filiale.xaml",
+              "RelativeToolTip": "ProectGeneral\\Filiale.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-08T20:21:36.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Tiket.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\Downloads\\ProectGeneral\\ProectGeneral\\ProectGeneral\\Tiket.xaml.cs",
+              "RelativeDocumentMoniker": "ProectGeneral\\Tiket.xaml.cs",
+              "ToolTip": "C:\\Users\\Student\\Downloads\\ProectGeneral\\ProectGeneral\\ProectGeneral\\Tiket.xaml.cs",
+              "RelativeToolTip": "ProectGeneral\\Tiket.xaml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAkwBsAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T08:20:51.417Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Tiket.xaml",
+              "DocumentMoniker": "C:\\Users\\Student\\Downloads\\ProectGeneral\\ProectGeneral\\ProectGeneral\\Tiket.xaml",
+              "RelativeDocumentMoniker": "ProectGeneral\\Tiket.xaml",
+              "ToolTip": "C:\\Users\\Student\\Downloads\\ProectGeneral\\ProectGeneral\\ProectGeneral\\Tiket.xaml",
+              "RelativeToolTip": "ProectGeneral\\Tiket.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-09T01:33:45.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Filiale.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\Downloads\\ProectGeneral\\ProectGeneral\\ProectGeneral\\Filiale.xaml.cs",
+              "RelativeDocumentMoniker": "ProectGeneral\\Filiale.xaml.cs",
+              "ToolTip": "C:\\Users\\Student\\Downloads\\ProectGeneral\\ProectGeneral\\ProectGeneral\\Filiale.xaml.cs",
+              "RelativeToolTip": "ProectGeneral\\Filiale.xaml.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAUwFAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T01:23:26.193Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

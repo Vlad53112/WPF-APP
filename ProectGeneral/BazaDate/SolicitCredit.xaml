@@ -1,0 +1,95 @@
+﻿<Window x:Class="ProectGeneral.BazaDate.SolicitCredit"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ProectGeneral.BazaDate"
+        mc:Ignorable="d"
+        Title="SolicitCredit" Height="600" Width="500">
+    <Border Background="#0F1E42">
+        <Grid Margin="30">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+            <TextBlock Text="Adaugare Credit"
+                   FontSize="26"
+                   FontWeight="SemiBold"
+                   Foreground="White"
+                   HorizontalAlignment="Center"
+                   Margin="0,0,0,30"/>
+            <StackPanel Grid.Row="1">
+                <StackPanel>
+                    <TextBlock Text="Tip credit" Foreground="#A0C4FF" FontSize="13" Margin="0,0,0,6"/>
+                    <ComboBox x:Name="cmbTipCredit" Height="46"
+                          Background="#0B162A"
+                          Foreground="Black"
+                          FontSize="15"
+                          Padding="14,0"
+                          BorderBrush="#1E90FF"
+                          BorderThickness="1.5">
+                        <ComboBoxItem Content="Imobiliar"/>
+                        <ComboBoxItem Content="Auto"/>
+                        <ComboBoxItem Content="Nevoi personale"/>
+                        <ComboBoxItem Content="Refinanțare"/>
+                        <ComboBoxItem Content="Ipotechar"/>
+                        <ComboBoxItem Content="Consum"/>
+                    </ComboBox>
+                </StackPanel>
+                <StackPanel>
+                    <TextBlock Text="Sumă credit (RON)" Foreground="#A0C4FF" FontSize="13" Margin="0,0,0,6"/>
+                    <TextBox x:Name="txtSuma" Height="46"
+                         Background="#0B162A"
+                         Foreground="White"
+                         FontSize="15"
+                         Padding="14,0"
+                         BorderBrush="#1E90FF"
+                         BorderThickness="1.5"
+                         Text="{Binding Suma, StringFormat=N2, UpdateSourceTrigger=PropertyChanged}"/>
+                </StackPanel>
+                <StackPanel>
+                    <TextBlock Text="Perioada (în luni)" Foreground="#A0C4FF" FontSize="13" Margin="0,0,0,6"/>
+                    <TextBox x:Name="txtPerioada" Height="46"
+                         Background="#0B162A"
+                         Foreground="White"
+                         FontSize="15"
+                         Padding="14,0"
+                         BorderBrush="#1E90FF"
+                         BorderThickness="1.5"
+                         Text="{Binding Perioada, UpdateSourceTrigger=PropertyChanged}"/>
+                </StackPanel>
+                <StackPanel>
+                    <TextBlock Text="Data acordării" Foreground="#A0C4FF" FontSize="13" Margin="0,0,0,6"/>
+                    <DatePicker x:Name="dpDataAcordarii" Height="46"
+                            Background="#0B162A"
+                            Foreground="Black"
+                            FontSize="15"
+                            BorderBrush="#1E90FF"
+                            BorderThickness="1.5"
+                            SelectedDate="{Binding DataAcordarii, UpdateSourceTrigger=PropertyChanged}"/>
+                </StackPanel>
+            </StackPanel>
+            <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,30,0,10">
+                <Button Content="Anulează"
+                    Width="120" Height="46"
+                    Background="#475569"
+                    Foreground="White"
+                    FontWeight="SemiBold"
+                    BorderThickness="0"
+                    Cursor="Hand"
+                    Click="BtnAnuleaza_Click"/>
+                <Button Content="Salvează credit"
+                    Width="180" Height="46"
+                    Margin=" 10,0,0,0"
+                    Background="#22C55E"
+                    Foreground="White"
+                    FontWeight="SemiBold"
+                    FontSize="15"
+                    BorderThickness="0"
+                    Cursor="Hand"
+                    Click="BtnSalveaza_Click"/>
+            </StackPanel>
+        </Grid>
+    </Border>
+</Window>

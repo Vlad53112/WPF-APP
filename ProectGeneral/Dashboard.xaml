@@ -1,0 +1,234 @@
+﻿<Page x:Class="ProectGeneral.Dashboard"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+      xmlns:local="clr-namespace:ProectGeneral"
+      mc:Ignorable="d"
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="Dashboard"
+      Background="#0B162A">
+    <Grid Margin="10">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="3*" />
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+        <ItemsControl ItemsSource="{Binding ConturiClient}"
+                      Grid.ColumnSpan="2"
+                      Margin="0,0,0,15">
+            <ItemsControl.ItemsPanel>
+                <ItemsPanelTemplate>
+                    <WrapPanel Orientation="Horizontal" HorizontalAlignment="Left"/>
+                </ItemsPanelTemplate>
+            </ItemsControl.ItemsPanel>
+            <ItemsControl.ItemTemplate>
+                <DataTemplate>
+                    <Border Width="130" Height="70" Margin="8" CornerRadius="12"
+                            BorderBrush="#1E90FF" BorderThickness="1" Cursor="Hand">
+                        <Border.Background>
+                            <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                                <GradientStop Color="#0A1F52" Offset="0"/>
+                                <GradientStop Color="#081A48" Offset="1"/>
+                            </LinearGradientBrush>
+                        </Border.Background>
+                        <Button Background="Transparent" BorderThickness="0"
+                                Command="{Binding DataContext.SelectareContCommand, RelativeSource={RelativeSource AncestorType=Page}}"
+                                CommandParameter="{Binding}">
+                            <StackPanel Margin="12,10">
+                                <TextBlock Text="{Binding TipCont}" FontWeight="SemiBold" FontSize="9" Foreground="#A0C4FF"/>
+                                <TextBlock Margin="0,6,0,4" FontWeight="Bold" FontSize="11" Foreground="#FFD700">
+                                    <Run Text="{Binding Sold, StringFormat=N0}"/>
+                                    <Run Text="{Binding Moneda}" FontSize="11"/>
+                                </TextBlock>
+                                <TextBlock Text="{Binding IBAN}" FontSize="7" Foreground="#718096"
+                                           FontFamily="Consolas" TextTrimming="CharacterEllipsis"/>
+                            </StackPanel>
+                        </Button>
+                    </Border>
+                </DataTemplate>
+            </ItemsControl.ItemTemplate>
+            <ItemsControl.Style>
+                <Style TargetType="ItemsControl">
+                    <Style.Triggers>
+                        <DataTrigger Binding="{Binding ConturiClient.Count}" Value="0">
+                            <Setter Property="Template">
+                                <Setter.Value>
+                                    <ControlTemplate>
+                                        <Border Background="#0F1B3A" CornerRadius="12" Padding="20" BorderBrush="#334466" BorderThickness="1">
+                                            <TextBlock Text="Niciun cont bancar activ" Foreground="#666" FontStyle="Italic" FontSize="14"/>
+                                        </Border>
+                                    </ControlTemplate>
+                                </Setter.Value>
+                            </Setter>
+                        </DataTrigger>
+                    </Style.Triggers>
+                </Style>
+            </ItemsControl.Style>
+        </ItemsControl>
+        <Border Grid.Row="1" CornerRadius="12" Margin="5" Background="#0B2945">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+                <TextBlock Text="Tranzacții recente" 
+                           HorizontalAlignment="Left" 
+                           Margin="13,10,0,10" 
+                           Foreground="White" 
+                           FontWeight="Bold"/>
+                <ListView Grid.Row="1"
+                          ItemsSource="{Binding TranzactiiAfisate}"
+                          Margin="13,0,13,13"
+                          Foreground="White"
+                          Background="#060E2A"
+                          BorderThickness="0"
+                          ScrollViewer.HorizontalScrollBarVisibility="Auto"
+                          ScrollViewer.VerticalScrollBarVisibility="Auto"
+                          x:Name="TranzactiiListView">
+                    <ListView.Resources>
+                        <Style TargetType="GridViewColumnHeader">
+                            <Setter Property="Background" Value="#071E51"/>
+                            <Setter Property="Foreground" Value="White"/>
+                            <Setter Property="FontWeight" Value="Bold"/>
+                            <Setter Property="HorizontalContentAlignment" Value="Center"/>
+                            <Setter Property="FontSize" Value="13"/>
+                            <Setter Property="Padding" Value="10,8"/>
+                            <Setter Property="Template">
+                                <Setter.Value>
+                                    <ControlTemplate TargetType="GridViewColumnHeader">
+                                        <Grid>
+                                            <Border Background="{TemplateBinding Background}"
+                                                    BorderBrush="#1E3A5F" BorderThickness="0,0,0,1">
+                                                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Center">
+                                                    <ContentPresenter Content="{TemplateBinding Content}" 
+                                                      VerticalAlignment="Center"/>
+                                                    <Path x:Name="SortArrow" 
+                                                          Data="M 0 0 L 6 6 L 12 0 Z" 
+                                                          Fill="#A0C4FF" 
+                                                          Width="8" Height="6" 
+                                                          Margin="8,0,0,0"
+                                                          Visibility="Collapsed"/>
+                                                </StackPanel>
+                                            </Border>
+                                        </Grid>
+                                        <ControlTemplate.Triggers>
+                                            <Trigger Property="Tag" Value="Ascending">
+                                                <Setter TargetName="SortArrow" Property="Visibility" Value="Visible"/>
+                                                <Setter TargetName="SortArrow" Property="Data" Value="M 0 6 L 6 0 L 12 6 Z"/>
+                                                <Setter TargetName="SortArrow" Property="Fill" Value="#4ADE80"/>
+                                            </Trigger>
+                                            <Trigger Property="Tag" Value="Descending">
+                                                <Setter TargetName="SortArrow" Property="Visibility" Value="Visible"/>
+                                                <Setter TargetName="SortArrow" Property="Data" Value="M 0 0 L 6 6 L 12 0 Z"/>
+                                                <Setter TargetName="SortArrow" Property="Fill" Value="#FF6B6B"/>
+                                            </Trigger>
+                                        </ControlTemplate.Triggers>
+                                    </ControlTemplate>
+                                </Setter.Value>
+                            </Setter>
+                            <EventSetter Event="Click" Handler="GridViewColumnHeader_Click"/>
+                        </Style>
+                    </ListView.Resources>
+                    <ListView.View>
+                        <GridView>
+                            <GridViewColumn Header="Cont Sursa" DisplayMemberBinding="{Binding ContSursaClient}" Width="120"/>
+                            <GridViewColumn Header="Cont Destinatie" DisplayMemberBinding="{Binding ContDestClient}" Width="120"/>
+                            <GridViewColumn Header="Sumă" DisplayMemberBinding="{Binding Suma, StringFormat=N0}" Width="100"/>
+                            <GridViewColumn Header="Data" DisplayMemberBinding="{Binding DataTranzactiei, StringFormat='dd.MM.yyyy HH:mm'}" Width="140"/>
+                            <GridViewColumn Header="Tip" DisplayMemberBinding="{Binding TipTranzactie}" Width="100"/>
+                            <GridViewColumn Header="Descriere" DisplayMemberBinding="{Binding Descriere}" Width="180"/>
+                            <GridViewColumn Header="Moneda" DisplayMemberBinding="{Binding Moneda}" Width="80"/>
+                        </GridView>
+                    </ListView.View>
+                </ListView>
+            </Grid>
+        </Border>
+        <Border Grid.Row="1" Grid.Column="1" 
+                Margin="5" 
+                CornerRadius="12" 
+                Background="#081A48">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+                <TextBlock Text="Credite active" 
+                           Margin="16,10,0,10" 
+                           FontWeight="Bold" 
+                           Foreground="White"/>
+                <ListBox Grid.Row="1"
+                         ItemsSource="{Binding CrediteClient}"
+                         Background="Transparent"
+                         BorderThickness="0"
+                         Foreground="White"
+                         ScrollViewer.HorizontalScrollBarVisibility="Disabled"
+                         ScrollViewer.VerticalScrollBarVisibility="Auto"
+                         Margin="5,0,5,10">
+                    <ListBox.ItemsPanel>
+                        <ItemsPanelTemplate>
+                            <StackPanel />
+                        </ItemsPanelTemplate>
+                    </ListBox.ItemsPanel>
+                    <ListBox.ItemTemplate>
+                        <DataTemplate>
+                            <Border Background="#0D1B3E"
+                                    CornerRadius="10"
+                                    Padding="14"
+                                    Margin="6"
+                                    MinWidth="150"
+                                    BorderBrush="#1E90FF"
+                                    BorderThickness="1">
+                                <StackPanel>
+                                    <Grid>
+                                        <TextBlock Text="{Binding TipCredit}" FontWeight="Bold" FontSize="10" Foreground="White"/>
+                                        <TextBlock Text="ACTIV" FontSize="8" Foreground="LightGreen" FontWeight="Bold"
+                                                   HorizontalAlignment="Right" VerticalAlignment="Center"/>
+                                    </Grid>
+                                    <TextBlock Text="{Binding Suma, StringFormat='Sumă: {0:N0} RON'}"
+                                               Foreground="#FFD700" FontSize="9" Margin="0,8,0,0"/>
+                                    <TextBlock Text="{Binding DataAcordarii, StringFormat='Acordat: {0:dd.MM.yyyy}'}"
+                                               Foreground="#A0C4FF" FontSize="8"/>
+                                    <TextBlock Margin="0,10,0,0" FontSize="10">
+                                        <Run Text="Perioada:" Foreground="#888"/>
+                                        <Run Text="{Binding Perioada}" Foreground="White"/>
+                                        <Run Text=" luni" Foreground="#888"/>
+                                    </TextBlock>
+                                    <TextBlock FontWeight="Bold" FontSize="9" Margin="0,4,0,0">
+                                        <Run Text="Rămase ≈" Foreground="#888"/>
+                                        <Run Text="{Binding Perioada, Converter={StaticResource LuniRamaseConverter}}"
+                                             Foreground="{Binding Perioada, Converter={StaticResource LuniRamaseConverter}, ConverterParameter=color}"/>
+                                        <Run Text=" luni" Foreground="#888"/>
+                                    </TextBlock>
+                                </StackPanel>
+                            </Border>
+                        </DataTemplate>
+                    </ListBox.ItemTemplate>
+                    <ListBox.Style>
+                        <Style TargetType="ListBox">
+                            <Style.Triggers>
+                                <DataTrigger Binding="{Binding CrediteClient.Count}" Value="0">
+                                    <Setter Property="Template">
+                                        <Setter.Value>
+                                            <ControlTemplate>
+                                                <TextBlock Text="Niciun credit activ la momentul actual"
+                                                           Foreground="#666666"
+                                                           FontStyle="Italic"
+                                                           FontSize="11"
+                                                           HorizontalAlignment="Center"
+                                                           VerticalAlignment="Center"/>
+                                            </ControlTemplate>
+                                        </Setter.Value>
+                                    </Setter>
+                                </DataTrigger>
+                            </Style.Triggers>
+                        </Style>
+                    </ListBox.Style>
+                </ListBox>
+            </Grid>
+        </Border>
+    </Grid>
+</Page>
